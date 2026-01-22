@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pandas
+sentence-transformers
+torch
+numpy
